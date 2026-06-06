@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fish Bucket Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="info">Fish Left: <span id="score">10</span></div>
+
+    <div id="game-area">
+        <!-- The Bucket -->
+        <div id="bucket">🪣</div>
+        
+        <!-- The 8 Direction Buttons -->
+        <button class="dir-btn" id="btn-up-left">↖️</button>
+        <button class="dir-btn" id="btn-up">⬆️</button>
+        <button class="dir-btn" id="btn-up-right">↗️</button>
+        <button class="dir-btn" id="btn-left">⬅️</button>
+        <button class="dir-btn" id="btn-right">➡️</button>
+        <button class="dir-btn" id="btn-down-left">↙️</button>
+        <button class="dir-btn" id="btn-down">⬇️</button>
+        <button class="dir-btn" id="btn-down-right">↘️</button>
+
+        <!-- The Trophy (Hidden until you win) -->
+        <div id="trophy">🏆<br>You Win!</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
